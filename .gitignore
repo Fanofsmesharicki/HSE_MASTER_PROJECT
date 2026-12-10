@@ -13,3 +13,12 @@ all_countries_electricity_technical
 generation_rebuild_check
 text_collection_all_needed
 all_countries_weather_texts
+/chronicle_assets/
+/text_availability_audit/
+
+# Text utility benchmark. Keep the index and compact result tables in Git.
+!/text_usefulness/README.md
+!/text_usefulness/results/*.csv
+/text_usefulness/reproduce/*.sqlite
+/text_usefulness/reproduce/*.zip
+/text_usefulness/reproduce/__pycache__/
