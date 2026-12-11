@@ -1,0 +1,31 @@
+{
+  "TOPICS": {
+    "power_outage": "blackout\\w*|power outages?|load shedding|stromausfall\\w*|coupur\\w* de courant|interruzion\\w* elettric\\w*|stroomstor\\w*|awari\\w* sieci",
+    "capacity": "(?:unavailable|available|installed) capacity|commission\\w* (?:a |new )?(?:plant|unit)|plant shutdown|power station|kraftwerk\\w*|central\\w* électri\\w*|elektrowni\\w*|capacità produttiva",
+    "interconnector": "interconnect\\w*|cross.border capacit\\w*|tie.line\\w*|transmission unavailability|stromleitung\\w*|interconnexion\\w*|połączeni\\w* transgranicz\\w*",
+    "consumption": "electricity demand|power demand|peak demand|demand response|electricity consumption|stromverbrauch|consommation électri\\w*|zużyci\\w* energii",
+    "gas": "natural gas|gas storage|gas price|gas supply|erdgas|gaz naturel|gas naturale|aardgas|gaz ziemny|lng",
+    "price": "(?:electricity|energy|power|gas) (?:tariff\\w*|price\\w*|subsid\\w*)|price cap|strompreis\\w*|prix de l.électricité|ceny prądu",
+    "industrial": "(?:steel|industrial|aluminium|aluminum|factory|smelter) (?:output|production|clos\\w*|shutdown\\w*|demand|plant)|industrieproduktion|production industrielle|produzione industriale|produkcj\\w* przemysłow\\w*",
+    "strike": "(?:strike|walkout|industrial action|grève|streik|scioper\\w*|staking|strajk)(?:\\b|s\\b)",
+    "restrictions": "demand reduction|rationing|energy saving|emergency measure\\w*|restrictions?|rationnement|energiespar\\w*|oszczędzan\\w* energii",
+    "activity": "public holiday|bank holiday|school closure\\w*|jour férié|feiertag|giorno festivo|feestdag|dzień wolny",
+    "wind": "(?:strong |high |severe )?wind speed|gust\\w*|rafales?|böen|vento fort\\w*|windstoten|poryw\\w*|wind generation",
+    "cloud": "cloud cover|sunny|sunshine|overcast|bewölk\\w*|sonnig|ensoleill\\w*|nuageux|soleggiat\\w*|nuvolos\\w*|bewolkt|zachmur\\w*",
+    "heat": "heat wave|heatwave|extreme heat|canicule|hitzewell\\w*|ondata di calore|hittegolf|upał\\w*",
+    "cold": "cold snap|extreme cold|freeze|grand froid|gelée|kältewelle|mróz|gelo|koudegolf",
+    "water": "hydropower|rainfall|reservoir|flood\\w*|snowpack|snowfall|water level|hochwasser|barrage|inondation|diga|powódź",
+    "trade": "electricity import\\w*|electricity export\\w*|net import\\w*|net export\\w*|stromimport\\w*|importation\\w* d.électricité|eksport\\w* energi\\w*"
+  },
+  "ALIAS_C": {
+    "BE": "belgium|belgique|belgië|belgien|brussels|bruxelles|wallonia",
+    "DE_LU": "germany|deutschland|allemagne|luxembourg|berlin|niemcy",
+    "FR": "france|français|frankreich|paris",
+    "GB": "uk|britain|british|united kingdom|england|scotland|london",
+    "IT": "italy|italia|italie|italien|roma|rome",
+    "NL": "netherlands|nederland|pays.bas|amsterdam|niederlande",
+    "PL": "poland|polska|pologne|polen|warsaw|warszawa",
+    "US48": "united states|america|états.unis|vereinigte staaten"
+  },
+  "body_characters": 3200
+}

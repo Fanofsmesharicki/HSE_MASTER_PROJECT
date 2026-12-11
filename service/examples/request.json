@@ -1,0 +1,439 @@
+{
+  "as_of": "2026-01-01",
+  "region": "FR",
+  "family": "load",
+  "horizon_days": 7,
+  "model": "logistic",
+  "history": [
+    {
+      "day": "2025-09-24",
+      "value_mw": 47798.4
+    },
+    {
+      "day": "2025-09-25",
+      "value_mw": 52844.2
+    },
+    {
+      "day": "2025-09-26",
+      "value_mw": 55277.1
+    },
+    {
+      "day": "2025-09-27",
+      "value_mw": 53507.2
+    },
+    {
+      "day": "2025-09-28",
+      "value_mw": 49040.3
+    },
+    {
+      "day": "2025-09-29",
+      "value_mw": 45331.0
+    },
+    {
+      "day": "2025-09-30",
+      "value_mw": 45188.2
+    },
+    {
+      "day": "2025-10-01",
+      "value_mw": 48686.2
+    },
+    {
+      "day": "2025-10-02",
+      "value_mw": 53145.8
+    },
+    {
+      "day": "2025-10-03",
+      "value_mw": 55192.9
+    },
+    {
+      "day": "2025-10-04",
+      "value_mw": 53332.0
+    },
+    {
+      "day": "2025-10-05",
+      "value_mw": 49091.3
+    },
+    {
+      "day": "2025-10-06",
+      "value_mw": 45869.8
+    },
+    {
+      "day": "2025-10-07",
+      "value_mw": 46357.2
+    },
+    {
+      "day": "2025-10-08",
+      "value_mw": 50473.3
+    },
+    {
+      "day": "2025-10-09",
+      "value_mw": 55387.8
+    },
+    {
+      "day": "2025-10-10",
+      "value_mw": 57615.0
+    },
+    {
+      "day": "2025-10-11",
+      "value_mw": 55615.4
+    },
+    {
+      "day": "2025-10-12",
+      "value_mw": 50951.2
+    },
+    {
+      "day": "2025-10-13",
+      "value_mw": 47125.0
+    },
+    {
+      "day": "2025-10-14",
+      "value_mw": 46974.6
+    },
+    {
+      "day": "2025-10-15",
+      "value_mw": 50576.0
+    },
+    {
+      "day": "2025-10-16",
+      "value_mw": 55224.9
+    },
+    {
+      "day": "2025-10-17",
+      "value_mw": 57500.5
+    },
+    {
+      "day": "2025-10-18",
+      "value_mw": 55851.6
+    },
+    {
+      "day": "2025-10-19",
+      "value_mw": 51754.5
+    },
+    {
+      "day": "2025-10-20",
+      "value_mw": 48572.9
+    },
+    {
+      "day": "2025-10-21",
+      "value_mw": 48986.9
+    },
+    {
+      "day": "2025-10-22",
+      "value_mw": 52934.2
+    },
+    {
+      "day": "2025-10-23",
+      "value_mw": 57625.7
+    },
+    {
+      "day": "2025-10-24",
+      "value_mw": 59630.5
+    },
+    {
+      "day": "2025-10-25",
+      "value_mw": 57463.5
+    },
+    {
+      "day": "2025-10-26",
+      "value_mw": 52727.8
+    },
+    {
+      "day": "2025-10-27",
+      "value_mw": 48943.6
+    },
+    {
+      "day": "2025-10-28",
+      "value_mw": 48938.3
+    },
+    {
+      "day": "2025-10-29",
+      "value_mw": 52752.5
+    },
+    {
+      "day": "2025-10-30",
+      "value_mw": 57629.7
+    },
+    {
+      "day": "2025-10-31",
+      "value_mw": 60093.3
+    },
+    {
+      "day": "2025-11-01",
+      "value_mw": 58546.1
+    },
+    {
+      "day": "2025-11-02",
+      "value_mw": 54439.3
+    },
+    {
+      "day": "2025-11-03",
+      "value_mw": 51139.1
+    },
+    {
+      "day": "2025-11-04",
+      "value_mw": 51354.7
+    },
+    {
+      "day": "2025-11-05",
+      "value_mw": 55072.3
+    },
+    {
+      "day": "2025-11-06",
+      "value_mw": 59559.1
+    },
+    {
+      "day": "2025-11-07",
+      "value_mw": 61434.1
+    },
+    {
+      "day": "2025-11-08",
+      "value_mw": 59244.3
+    },
+    {
+      "day": "2025-11-09",
+      "value_mw": 54598.2
+    },
+    {
+      "day": "2025-11-10",
+      "value_mw": 50994.0
+    },
+    {
+      "day": "2025-11-11",
+      "value_mw": 51215.3
+    },
+    {
+      "day": "2025-11-12",
+      "value_mw": 55246.9
+    },
+    {
+      "day": "2025-11-13",
+      "value_mw": 60279.2
+    },
+    {
+      "day": "2025-11-14",
+      "value_mw": 62797.7
+    },
+    {
+      "day": "2025-11-15",
+      "value_mw": 61191.7
+    },
+    {
+      "day": "2025-11-16",
+      "value_mw": 56926.7
+    },
+    {
+      "day": "2025-11-17",
+      "value_mw": 53407.9
+    },
+    {
+      "day": "2025-11-18",
+      "value_mw": 53397.7
+    },
+    {
+      "day": "2025-11-19",
+      "value_mw": 56937.7
+    },
+    {
+      "day": "2025-11-20",
+      "value_mw": 61338.7
+    },
+    {
+      "day": "2025-11-21",
+      "value_mw": 63240.7
+    },
+    {
+      "day": "2025-11-22",
+      "value_mw": 61183.9
+    },
+    {
+      "day": "2025-11-23",
+      "value_mw": 56744.3
+    },
+    {
+      "day": "2025-11-24",
+      "value_mw": 53369.7
+    },
+    {
+      "day": "2025-11-25",
+      "value_mw": 53787.3
+    },
+    {
+      "day": "2025-11-26",
+      "value_mw": 57934.0
+    },
+    {
+      "day": "2025-11-27",
+      "value_mw": 62971.9
+    },
+    {
+      "day": "2025-11-28",
+      "value_mw": 65385.1
+    },
+    {
+      "day": "2025-11-29",
+      "value_mw": 63588.8
+    },
+    {
+      "day": "2025-11-30",
+      "value_mw": 59095.1
+    },
+    {
+      "day": "2025-12-01",
+      "value_mw": 55365.0
+    },
+    {
+      "day": "2025-12-02",
+      "value_mw": 55212.8
+    },
+    {
+      "day": "2025-12-03",
+      "value_mw": 58714.9
+    },
+    {
+      "day": "2025-12-04",
+      "value_mw": 63191.3
+    },
+    {
+      "day": "2025-12-05",
+      "value_mw": 65263.4
+    },
+    {
+      "day": "2025-12-06",
+      "value_mw": 63430.0
+    },
+    {
+      "day": "2025-12-07",
+      "value_mw": 59212.4
+    },
+    {
+      "day": "2025-12-08",
+      "value_mw": 56003.8
+    },
+    {
+      "day": "2025-12-09",
+      "value_mw": 56491.0
+    },
+    {
+      "day": "2025-12-10",
+      "value_mw": 60593.7
+    },
+    {
+      "day": "2025-12-11",
+      "value_mw": 65484.9
+    },
+    {
+      "day": "2025-12-12",
+      "value_mw": 67684.6
+    },
+    {
+      "day": "2025-12-13",
+      "value_mw": 65660.1
+    },
+    {
+      "day": "2025-12-14",
+      "value_mw": 60979.6
+    },
+    {
+      "day": "2025-12-15",
+      "value_mw": 57149.8
+    },
+    {
+      "day": "2025-12-16",
+      "value_mw": 57009.3
+    },
+    {
+      "day": "2025-12-17",
+      "value_mw": 60631.6
+    },
+    {
+      "day": "2025-12-18",
+      "value_mw": 65307.4
+    },
+    {
+      "day": "2025-12-19",
+      "value_mw": 67609.4
+    },
+    {
+      "day": "2025-12-20",
+      "value_mw": 65979.8
+    },
+    {
+      "day": "2025-12-21",
+      "value_mw": 61890.1
+    },
+    {
+      "day": "2025-12-22",
+      "value_mw": 58702.4
+    }
+  ],
+  "corpora": [
+    {
+      "corpus": "news",
+      "documents": [
+        {
+          "available_at": "2025-12-10T12:00:00Z",
+          "source": "demo_news",
+          "title": "France electricity demand expected to climb",
+          "text": "An early cold snap could raise electricity consumption and peak demand."
+        },
+        {
+          "available_at": "2025-12-18T12:00:00Z",
+          "source": "demo_news",
+          "title": "French factory announced a change",
+          "text": "Industrial production will resume following the strike."
+        },
+        {
+          "available_at": "2026-01-02T12:00:00Z",
+          "source": "demo_news",
+          "title": "Electricity demand update",
+          "text": "This text was published after the forecast date."
+        }
+      ]
+    },
+    {
+      "corpus": "energy",
+      "documents": [
+        {
+          "available_at": "2025-12-11T12:00:00Z",
+          "source": "demo_grid",
+          "title": "France power station capacity update",
+          "text": "The operator announced available capacity and interconnector maintenance."
+        },
+        {
+          "available_at": "2025-12-25T12:00:00Z",
+          "source": "demo_grid",
+          "title": "Electricity import forecast",
+          "text": "Electricity imports are expected to increase during maintenance."
+        }
+      ]
+    },
+    {
+      "corpus": "weather",
+      "documents": [
+        {
+          "available_at": "2025-12-19T12:00:00Z",
+          "source": "demo_weather",
+          "title": "Cold snap expected in France",
+          "text": "An episode of extreme cold and strong wind speed is expected in the coming days."
+        },
+        {
+          "available_at": "2025-12-28T12:00:00Z",
+          "source": "demo_weather",
+          "title": "France cloud cover outlook",
+          "text": "The forecast expects cloud cover and strong gusts."
+        }
+      ]
+    },
+    {
+      "corpus": "government",
+      "documents": [
+        {
+          "available_at": "2026-01-03T12:00:00Z",
+          "source": "demo_government",
+          "title": "Electricity tariff update",
+          "text": "This text is also too late for the forecast."
+        }
+      ]
+    }
+  ]
+}

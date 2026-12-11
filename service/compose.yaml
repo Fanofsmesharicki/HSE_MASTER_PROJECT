@@ -1,0 +1,29 @@
+services:
+  api:
+    build: .
+    ports:
+      - "127.0.0.1:8000:8000"
+    environment:
+      DATABASE_URL: postgresql+psycopg://utility:${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}@db:5432/utility
+      SERVICE_USERNAME: ${SERVICE_USERNAME:?Set SERVICE_USERNAME}
+      SERVICE_PASSWORD: ${SERVICE_PASSWORD:?Set SERVICE_PASSWORD}
+      JWT_SECRET: ${JWT_SECRET:?Set JWT_SECRET}
+    depends_on:
+      db:
+        condition: service_healthy
+  db:
+    image: postgres:17-alpine
+    environment:
+      POSTGRES_DB: utility
+      POSTGRES_USER: utility
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD}
+    volumes:
+      - database:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD", "pg_isready", "-U", "utility", "-d", "utility"]
+      interval: 3s
+      timeout: 3s
+      retries: 15
+
+volumes:
+  database:
