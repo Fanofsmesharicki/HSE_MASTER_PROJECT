@@ -1,0 +1,160 @@
+{
+  "model_version": "checkpoint3-4932dd9d1810-v1",
+  "gain_threshold_pct": 3.0,
+  "experiments": [
+    {
+      "id": "prior",
+      "model": "prior",
+      "feature_set": "constant",
+      "dataset_version": "4932dd9d1810",
+      "validation": {
+        "brier": 0.11334977835222966,
+        "average_precision": 0.12903225806451613
+      },
+      "test": {
+        "brier": 0.08120486610814144,
+        "average_precision": 0.08881578947368421
+      }
+    },
+    {
+      "id": "logistic-setup",
+      "model": "logistic",
+      "feature_set": "setup",
+      "dataset_version": "4932dd9d1810",
+      "parameter": "C",
+      "value": 10.0,
+      "validation": {
+        "brier": 0.10729675861548005,
+        "average_precision": 0.22266367133069848
+      },
+      "test": {
+        "brier": 0.08096302345392944,
+        "average_precision": 0.1350287967843648
+      }
+    },
+    {
+      "id": "logistic-setup-text",
+      "model": "logistic",
+      "feature_set": "setup-text",
+      "dataset_version": "4932dd9d1810",
+      "parameter": "C",
+      "value": 1.0,
+      "validation": {
+        "brier": 0.10849110190651269,
+        "average_precision": 0.21213222608640733
+      },
+      "test": {
+        "brier": 0.08432967499028109,
+        "average_precision": 0.15736411434420636
+      }
+    },
+    {
+      "id": "logistic-setup-series",
+      "model": "logistic",
+      "feature_set": "setup-series",
+      "dataset_version": "4932dd9d1810",
+      "parameter": "C",
+      "value": 0.1,
+      "validation": {
+        "brier": 0.11417475759441902,
+        "average_precision": 0.16262157676379502
+      },
+      "test": {
+        "brier": 0.08099866370388432,
+        "average_precision": 0.13857461959402156
+      }
+    },
+    {
+      "id": "logistic-setup-series-text",
+      "model": "logistic",
+      "feature_set": "setup-series-text",
+      "dataset_version": "4932dd9d1810",
+      "parameter": "C",
+      "value": 0.1,
+      "validation": {
+        "brier": 0.11482925822395544,
+        "average_precision": 0.1637893589367223
+      },
+      "test": {
+        "brier": 0.08122408204781642,
+        "average_precision": 0.18868916286642712
+      }
+    },
+    {
+      "id": "naive_bayes-setup",
+      "model": "naive_bayes",
+      "feature_set": "setup",
+      "dataset_version": "4932dd9d1810",
+      "parameter": "var_smoothing",
+      "value": 1e-09,
+      "validation": {
+        "brier": 0.10625108327646346,
+        "average_precision": 0.22397748514451232
+      },
+      "test": {
+        "brier": 0.08294985912402901,
+        "average_precision": 0.13635119610096336
+      }
+    },
+    {
+      "id": "naive_bayes-setup-text",
+      "model": "naive_bayes",
+      "feature_set": "setup-text",
+      "dataset_version": "4932dd9d1810",
+      "parameter": "var_smoothing",
+      "value": 1.0,
+      "validation": {
+        "brier": 0.11078651827890039,
+        "average_precision": 0.19640686246584182
+      },
+      "test": {
+        "brier": 0.086713580139197,
+        "average_precision": 0.12992660181256768
+      }
+    },
+    {
+      "id": "naive_bayes-setup-series",
+      "model": "naive_bayes",
+      "feature_set": "setup-series",
+      "dataset_version": "4932dd9d1810",
+      "parameter": "var_smoothing",
+      "value": 1.0,
+      "validation": {
+        "brier": 0.15413873910724143,
+        "average_precision": 0.1995584996067118
+      },
+      "test": {
+        "brier": 0.09937336927137586,
+        "average_precision": 0.12853323358478894
+      }
+    },
+    {
+      "id": "naive_bayes-setup-series-text",
+      "model": "naive_bayes",
+      "feature_set": "setup-series-text",
+      "dataset_version": "4932dd9d1810",
+      "parameter": "var_smoothing",
+      "value": 1.0,
+      "validation": {
+        "brier": 0.15292905388011405,
+        "average_precision": 0.18140277801692264
+      },
+      "test": {
+        "brier": 0.10074551815486203,
+        "average_precision": 0.12557664596414042
+      }
+    }
+  ],
+  "models": [
+    {
+      "id": "logistic",
+      "name": "LogisticRegression",
+      "experiment_id": "logistic-setup-series-text"
+    },
+    {
+      "id": "naive_bayes",
+      "name": "GaussianNB",
+      "experiment_id": "naive_bayes-setup-series-text"
+    }
+  ]
+}

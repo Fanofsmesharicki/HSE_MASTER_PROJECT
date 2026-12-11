@@ -22,3 +22,7 @@ all_countries_weather_texts
 /text_usefulness/reproduce/*.sqlite
 /text_usefulness/reproduce/*.zip
 /text_usefulness/reproduce/__pycache__/
+
+!/service/README.md
+/service/.pytest_cache/
+/service/*.sqlite*

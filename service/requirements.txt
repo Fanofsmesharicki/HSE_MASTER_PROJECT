@@ -1,0 +1,12 @@
+fastapi>=0.115,<1
+uvicorn>=0.34,<1
+pydantic>=2.10,<3
+SQLAlchemy>=2.0,<2.1
+alembic>=1.14,<2
+psycopg[binary]>=3.2,<4
+PyJWT>=2.10,<3
+python-multipart>=0.0.20,<1
+numpy==2.4.1
+pandas==3.0.0
+scikit-learn==1.8.0
+joblib==1.5.3
